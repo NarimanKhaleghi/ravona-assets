@@ -1,0 +1,416 @@
+{
+  "releaseTag": "assets-v1",
+  "assetsRepo": "NarimanKhaleghi/ravona-assets",
+  "items": [
+    {
+      "id": "core-vad",
+      "kind": "core",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/silero_vad.onnx.gz",
+      "releaseName": "core-vad.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/core-vad.gz",
+      "size": 1936861,
+      "sha256": "4f4fd094f7d05a852d037c5c190c91fd2c0b87047f4f788da63ad7322e7fbc13",
+      "installedSize": 0
+    },
+    {
+      "id": "core-paragraph",
+      "kind": "core",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tinypar.tpar.gz",
+      "releaseName": "core-paragraph.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/core-paragraph.gz",
+      "size": 714826,
+      "sha256": "cc84c450dd4e4fd84932e09f1e4154cced22ce2026a2e949d26ceeca072a4d50",
+      "installedSize": 0
+    },
+    {
+      "id": "core-langid",
+      "kind": "core",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tinylid.bin.gz",
+      "releaseName": "core-langid.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/core-langid.gz",
+      "size": 3877996,
+      "sha256": "40237963d6012b31ac8a62a3efe887f0a1a1a07ed6dd99bf0b3e48b739029876",
+      "installedSize": 0
+    },
+    {
+      "id": "fa",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/fa.tzf.gz",
+      "releaseName": "asr-fa.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-fa.gz",
+      "size": 35815690,
+      "sha256": "88dce8f9af55e337f325834222808017fe5764a35e5a8ac52375b4779808e71f",
+      "installedSize": 0
+    },
+    {
+      "id": "en-fa",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/en-fa.tzf.gz",
+      "releaseName": "asr-en-fa.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-en-fa.gz",
+      "size": 30111631,
+      "sha256": "026ec5da9f9eede7619f2c18e1fe2766a389dd6368f998572d2edc7cb9e36411",
+      "installedSize": 0
+    },
+    {
+      "id": "en-es-it-pt",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/en-es-it-pt.tzf.gz",
+      "releaseName": "asr-en-es-it-pt.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-en-es-it-pt.gz",
+      "size": 32201841,
+      "sha256": "7f2dcfcf16abd076769291aff538afa48ae08697c1ec69b90c7b9896f28b2e20",
+      "installedSize": 0
+    },
+    {
+      "id": "en-ru-uk",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/en-ru-uk.tzf.gz",
+      "releaseName": "asr-en-ru-uk.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-en-ru-uk.gz",
+      "size": 33400935,
+      "sha256": "5215d4e6c90b9c119f1267862d83833ba5b6ea9c28c5df4ebefe4265e26f2f53",
+      "installedSize": 0
+    },
+    {
+      "id": "en-km",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/en-km.tzf.gz",
+      "releaseName": "asr-en-km.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-en-km.gz",
+      "size": 30127841,
+      "sha256": "3c967ecf85208ef859f8610084df306b844f01a82f072aeda1413f960774d590",
+      "installedSize": 0
+    },
+    {
+      "id": "ar",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ar.tzf.gz",
+      "releaseName": "asr-ar.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ar.gz",
+      "size": 31288180,
+      "sha256": "ab77dcb6a17fd2b4b0d0ecf1534f6b1147ab28dbabcd6e5a4c4340bdd5eeb4e3",
+      "installedSize": 0
+    },
+    {
+      "id": "tr-az",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tr-az.tzf.gz",
+      "releaseName": "asr-tr-az.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-tr-az.gz",
+      "size": 31313496,
+      "sha256": "8c24de3262e4615cb0734a32be7ebf9e48eaddf60d9a9bfd4f95d16bb0691a78",
+      "installedSize": 0
+    },
+    {
+      "id": "fr-de",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/fr-de.tzf.gz",
+      "releaseName": "asr-fr-de.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-fr-de.gz",
+      "size": 32274593,
+      "sha256": "bad824503ae2250abab9004e36e863746e540209e01200a2294314e185a6b226",
+      "installedSize": 0
+    },
+    {
+      "id": "zh",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/zh.tzf.gz",
+      "releaseName": "asr-zh.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-zh.gz",
+      "size": 37248428,
+      "sha256": "533cd1ccf30fc6f4e0308dfa81f80f0323bacc51a927c1850a24e7a8e176bb59",
+      "installedSize": 0
+    },
+    {
+      "id": "yue",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/yue.tzf.gz",
+      "releaseName": "asr-yue.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-yue.gz",
+      "size": 39728127,
+      "sha256": "8e7cce5aed5c546930259bb7f0eb5073b72194c2a403775b5b30e00c32fec29e",
+      "installedSize": 0
+    },
+    {
+      "id": "ja",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ja.tzf.gz",
+      "releaseName": "asr-ja.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ja.gz",
+      "size": 38764152,
+      "sha256": "a45ae9ceefd835f445129186d305162ee40a2c7603b2c8bd762e4a51cbb303d7",
+      "installedSize": 0
+    },
+    {
+      "id": "ko",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ko.tzf.gz",
+      "releaseName": "asr-ko.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ko.gz",
+      "size": 37771646,
+      "sha256": "90628502ceb88b0d06f7d47a0d01f2a2c5be7ff5df940050c8a58837396a24f0",
+      "installedSize": 0
+    },
+    {
+      "id": "hi-mr-ur",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/hi-mr-ur.tzf.gz",
+      "releaseName": "asr-hi-mr-ur.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-hi-mr-ur.gz",
+      "size": 31845582,
+      "sha256": "e3e961db0dfb0fc7508b70015280a1e7aae97d5a458840ca08b7d475e59a94ed",
+      "installedSize": 0
+    },
+    {
+      "id": "id-ms",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/id-ms.tzf.gz",
+      "releaseName": "asr-id-ms.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-id-ms.gz",
+      "size": 31307736,
+      "sha256": "5f4dc3a9a59b4ffbac3dfcef3cbd487c1859cb3967f38c1400e7a85230ae7eac",
+      "installedSize": 0
+    },
+    {
+      "id": "nl-sv-no-da-is-af",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/nl-sv-no-da-is-af.tzf.gz",
+      "releaseName": "asr-nl-sv-no-da-is-af.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-nl-sv-no-da-is-af.gz",
+      "size": 38278216,
+      "sha256": "f3953e13b986071c11fc333ae6d9ca973fc0a67e9364fb5203e4ac7082e8d234",
+      "installedSize": 0
+    },
+    {
+      "id": "pl-cs-sk",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/pl-cs-sk.tzf.gz",
+      "releaseName": "asr-pl-cs-sk.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-pl-cs-sk.gz",
+      "size": 31813763,
+      "sha256": "66ecf9a7b787e9dc77e8b1eb56357e38f309101ea8c531825b34961f8da891fd",
+      "installedSize": 0
+    },
+    {
+      "id": "hu-fi-et",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/hu-fi-et.tzf.gz",
+      "releaseName": "asr-hu-fi-et.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-hu-fi-et.gz",
+      "size": 37774766,
+      "sha256": "1a9748a89206e1dd0d34111d36e9c26e6ce81118da9258287601adcaaebca353",
+      "installedSize": 0
+    },
+    {
+      "id": "ro-sq",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ro-sq.tzf.gz",
+      "releaseName": "asr-ro-sq.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ro-sq.gz",
+      "size": 36809390,
+      "sha256": "3ded1e7a2330cf38ebabbf1521d90f91ab6f3c32fbf01be009910fc190546d91",
+      "installedSize": 0
+    },
+    {
+      "id": "bg-sr-hr-bs-sl-mk",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/bg-sr-hr-bs-sl-mk.tzf.gz",
+      "releaseName": "asr-bg-sr-hr-bs-sl-mk.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-bg-sr-hr-bs-sl-mk.gz",
+      "size": 36792910,
+      "sha256": "5a0818f88129b4ca15a6e5684901329a056661d9b8b8025d69ac8bb242d9d189",
+      "installedSize": 0
+    },
+    {
+      "id": "he",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/he.tzf.gz",
+      "releaseName": "asr-he.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-he.gz",
+      "size": 37799563,
+      "sha256": "dcda824d137c690816796803af6dfccaab82beb3a1d9387e446803b12aa2d365",
+      "installedSize": 0
+    },
+    {
+      "id": "ku",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ku.tzf.gz",
+      "releaseName": "asr-ku.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ku.gz",
+      "size": 36787158,
+      "sha256": "142e1985f19571e75761fecd7d40d27d67f6c21090e4245cdebbb28205b08ae8",
+      "installedSize": 0
+    },
+    {
+      "id": "uz",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/uz.tzf.gz",
+      "releaseName": "asr-uz.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-uz.gz",
+      "size": 34192838,
+      "sha256": "28593eb4d94907077162a508c3953913e25ee1ae7e1c49888812e86e4a955546",
+      "installedSize": 0
+    },
+    {
+      "id": "kk-ky",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/kk-ky.tzf.gz",
+      "releaseName": "asr-kk-ky.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-kk-ky.gz",
+      "size": 37766858,
+      "sha256": "9af0bc3bb49824d7c5e02a9f81118b19d5d8984af75479a8ab18e8e0ccc7bd12",
+      "installedSize": 0
+    },
+    {
+      "id": "ka-hy",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ka-hy.tzf.gz",
+      "releaseName": "asr-ka-hy.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ka-hy.gz",
+      "size": 36813389,
+      "sha256": "28977ea8f4dae34968e1bc8f717dc8c34773fdbad97e5991c4fa369e22e5d73b",
+      "installedSize": 0
+    },
+    {
+      "id": "th-lo",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/th-lo.tzf.gz",
+      "releaseName": "asr-th-lo.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-th-lo.gz",
+      "size": 36804870,
+      "sha256": "0293cfe94a3a344c308365e348570427d6436f7bcc737da961d69eedc4c2b7d8",
+      "installedSize": 0
+    },
+    {
+      "id": "vi",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/vi.tzf.gz",
+      "releaseName": "asr-vi.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-vi.gz",
+      "size": 36794068,
+      "sha256": "57435cb0ccc03aabd571b15fe550dcb5474f7abc75d4e7f541aaa7d5cf6d25fe",
+      "installedSize": 0
+    },
+    {
+      "id": "ta-te-kn-ml",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/ta-te-kn-ml.tzf.gz",
+      "releaseName": "asr-ta-te-kn-ml.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-ta-te-kn-ml.gz",
+      "size": 38749394,
+      "sha256": "650a602c38c3472f0edc7aed79419fa059dc1b8887dc2e49e2333503add04853",
+      "installedSize": 0
+    },
+    {
+      "id": "gu-bn-pa-si-or-as",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/gu-bn-pa-si-or-as.tzf.gz",
+      "releaseName": "asr-gu-bn-pa-si-or-as.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-gu-bn-pa-si-or-as.gz",
+      "size": 38290793,
+      "sha256": "5199fb8981ed019731d7baa1b078043607814b9c10ee76f0ef741a4583d9c83d",
+      "installedSize": 0
+    },
+    {
+      "id": "lt-lv",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/lt-lv.tzf.gz",
+      "releaseName": "asr-lt-lv.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-lt-lv.gz",
+      "size": 36807639,
+      "sha256": "908d833e27a77289c20ff114b9567e45836d33eb7b79af037df649906b7d6991",
+      "installedSize": 0
+    },
+    {
+      "id": "tt-ba",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tt-ba.tzf.gz",
+      "releaseName": "asr-tt-ba.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-tt-ba.gz",
+      "size": 37754681,
+      "sha256": "3417ec872ce7cd9fff0935534a01d788d05b66d5c3e1b6c84f2b46d020442052",
+      "installedSize": 0
+    },
+    {
+      "id": "mn",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/mn.tzf.gz",
+      "releaseName": "asr-mn.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-mn.gz",
+      "size": 36715471,
+      "sha256": "4ad0c074a4996f2e7de27a96504b5967fb53dc218b1c701c7c7b34d87f50f295",
+      "installedSize": 0
+    },
+    {
+      "id": "my",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/my.tzf.gz",
+      "releaseName": "asr-my.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-my.gz",
+      "size": 35838550,
+      "sha256": "d0deec7b8c745e5f66424c3b98e745d300b0c5f881372a040216dfcbdffda7ce",
+      "installedSize": 0
+    },
+    {
+      "id": "be",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/be.tzf.gz",
+      "releaseName": "asr-be.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-be.gz",
+      "size": 36771925,
+      "sha256": "550c75a2e67f7d9a8f9a294a30d174ea3d4e6823035ce7905581f034c406f744",
+      "installedSize": 0
+    },
+    {
+      "id": "el",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/el.tzf.gz",
+      "releaseName": "asr-el.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-el.gz",
+      "size": 35845004,
+      "sha256": "d3f8672c1908d2bcc34c92ee33b32ea89deea0c0e94559b923d5b4a7f3cc2361",
+      "installedSize": 0
+    },
+    {
+      "id": "tg",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tg.tzf.gz",
+      "releaseName": "asr-tg.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-tg.gz",
+      "size": 36742394,
+      "sha256": "362f72d70df36b7c7dfeb78b440165d2c3035468dcb39eed0997aa371ebe2f69",
+      "installedSize": 0
+    },
+    {
+      "id": "tk",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/tk.tzf.gz",
+      "releaseName": "asr-tk.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-tk.gz",
+      "size": 36778359,
+      "sha256": "17c8a03f92f6a80f3d20536fea81b685b8fe801f7b2226c767cf0f27fb27c967",
+      "installedSize": 0
+    },
+    {
+      "id": "am",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/am.tzf.gz",
+      "releaseName": "asr-am.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-am.gz",
+      "size": 36730123,
+      "sha256": "51a75b6df8bdc1b1d220015c5a9849499dfe63b8e1c59b7e9d4fa5777f6bb827",
+      "installedSize": 0
+    },
+    {
+      "id": "bn",
+      "kind": "asr",
+      "source": "https://huggingface.co/TelegramMessenger/TinyASR/resolve/main/models/bn.tzf.gz",
+      "releaseName": "asr-bn.gz",
+      "downloadUrl": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/assets-v1/asr-bn.gz",
+      "size": 35834382,
+      "sha256": "acf676cdf33b97072f83224a5af7af105f1a4d86d7e448b6a4afc5d387cba791",
+      "installedSize": 0
+    }
+  ]
+}
