@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "publishedAt": "2026-12-31",
+  "notes": [
+    "نسخهٔ سبک راونا برای اندروید ۸ به بالا (API 26+)؛ تبدیل گفتار به متن روی خود دستگاه و بدون ارسال صوت یا متن به سرور.",
+    "نصب اولیهٔ سبک: فایل‌های زبان و هستهٔ لازم در اولین اجرا با راهنمای داخل برنامه دانلود می‌شوند؛ بعد از آن تبدیل گفتار آفلاین است.",
+    "بستهٔ زبان فارسی و دو بستهٔ انگلیسی (به‌همراه فارسی) و ۳۵ بستهٔ دیگر از فهرست کامل زبان‌ها در دسترس‌اند.",
+    "بررسی آخرین نسخه از بخش «تنظیمات ← بروزرسانی»؛ انتخاب خودکار فایل مناسب پردازنده، دانلود، بررسی سلامت و اصالت و باز کردن نصب.",
+    "نسخه‌های جدا برای گوشی‌های ۶۴بیتی ARM، ۳۲بیتی ARM، شبیه‌ساز ۶۴بیتی x86 و یک نسخهٔ همگانی."
+  ],
+  "assets": [
+    {
+      "abi": "arm64-v8a",
+      "name": "Ravona-1.0.0-arm64-v8a.apk",
+      "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-arm64-v8a.apk",
+      "size": 2291715,
+      "sha256": "dcf062d0fe2c2449f1854ef43120ca12d9fc4a0811f91ce09c2087fdbd9840a9"
+    },
+    {
+      "abi": "armeabi-v7a",
+      "name": "Ravona-1.0.0-armeabi-v7a.apk",
+      "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-armeabi-v7a.apk",
+      "size": 2205487,
+      "sha256": "09739ed560e2a7ec4048c9d62470679cba1e3e0792f0f2bbebe7df0ca2619b72"
+    },
+    {
+      "abi": "x86_64",
+      "name": "Ravona-1.0.0-x86_64.apk",
+      "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-x86_64.apk",
+      "size": 2419093,
+      "sha256": "76cefeb20d78e377715b797e26f4a93551966a8a5d8adb876e17db85a10e4cde"
+    },
+    {
+      "abi": "universal",
+      "name": "Ravona-1.0.0-universal.apk",
+      "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-universal.apk",
+      "size": 3440815,
+      "sha256": "509298c635b81c03b8ee4ebc5f0af6cb0e00d3980ddc697b734be72ccb89aeab"
+    }
+  ]
+}
