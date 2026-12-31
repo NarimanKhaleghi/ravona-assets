@@ -2,7 +2,7 @@
   "schema": 1,
   "versionCode": 1,
   "versionName": "1.0.0",
-  "publishedAt": "2026-12-31",
+  "publishedAt": "2027-01-01",
   "notes": [
     "نسخهٔ سبک راونا برای اندروید ۸ به بالا (API 26+)؛ تبدیل گفتار به متن روی خود دستگاه و بدون ارسال صوت یا متن به سرور.",
     "نصب اولیهٔ سبک: فایل‌های زبان و هستهٔ لازم در اولین اجرا با راهنمای داخل برنامه دانلود می‌شوند؛ بعد از آن تبدیل گفتار آفلاین است.",
@@ -15,29 +15,29 @@
       "abi": "arm64-v8a",
       "name": "Ravona-1.0.0-arm64-v8a.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-arm64-v8a.apk",
-      "size": 2463123,
-      "sha256": "9b062544955ffe4e38b8da873e4e60612e92f38c7d7a4a534a000c7d5147b5f0"
+      "size": 2638949,
+      "sha256": "f3c5d27a306e7ff3802d4a44a68fd91161c8d169f06e9775aa6208a5f15ec56a"
     },
     {
       "abi": "armeabi-v7a",
       "name": "Ravona-1.0.0-armeabi-v7a.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-armeabi-v7a.apk",
-      "size": 2365407,
-      "sha256": "1e6348910942edd6023cac74172fc352e3dc4b4ddb280d73e4bdf3fe3f645cb1"
+      "size": 2541273,
+      "sha256": "da1b1b987e4c6e9d2ddca4f517361ccc350da5cbc27aff87cc6637c9e988e38d"
     },
     {
       "abi": "x86_64",
       "name": "Ravona-1.0.0-x86_64.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-x86_64.apk",
-      "size": 2594377,
-      "sha256": "13451dd1c5b21be00a8dc5323c414ef14d5b16dd3ec37f8b7db886a6efb766be"
+      "size": 2770239,
+      "sha256": "0cd92d48ba4f307ffeab5c7b51bf84eadacd7badfd809b8db96e308b797e73f4"
     },
     {
       "abi": "universal",
       "name": "Ravona-1.0.0-universal.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-universal.apk",
-      "size": 3707387,
-      "sha256": "86968cc01bcad13689d1f616f64ca52b8a28d16f650df1727b9b408233681d4e"
+      "size": 3882905,
+      "sha256": "d420931686d49cacb719f3606d976516bfdf7a57bec7e00cd2c4c0f158f611c6"
     }
   ]
 }
