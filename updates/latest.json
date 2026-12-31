@@ -15,29 +15,29 @@
       "abi": "arm64-v8a",
       "name": "Ravona-1.0.0-arm64-v8a.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-arm64-v8a.apk",
-      "size": 4051218,
-      "sha256": "b93519128d23e9c39055a3a1418e04640f76c6f31aef71bb20ae6fde41ba7566"
+      "size": 3534042,
+      "sha256": "13d8b998862710b6fd5429959a0dfc89caf3a46beebbf48fb79def51acaba5bb"
     },
     {
       "abi": "armeabi-v7a",
       "name": "Ravona-1.0.0-armeabi-v7a.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-armeabi-v7a.apk",
-      "size": 3953542,
-      "sha256": "4da7c8eb030a5881f350370bf91c680b4ee1637086e26b28a691a752c7c557a8"
+      "size": 3436366,
+      "sha256": "0268018837870459e02899a9a1fca223b73f2174b94c70bed0cf9281df80afad"
     },
     {
       "abi": "x86_64",
       "name": "Ravona-1.0.0-x86_64.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-x86_64.apk",
-      "size": 4182508,
-      "sha256": "cfce833afc3461d1e0004186be9f044d0be0dad51f245bb11b1049d42e144fbc"
+      "size": 3665332,
+      "sha256": "1bd87b18324573d922ef300c99d8359febbf9071580bd0a7c9f97b849219680a"
     },
     {
       "abi": "universal",
       "name": "Ravona-1.0.0-universal.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-universal.apk",
-      "size": 5295174,
-      "sha256": "55455919b1a4c32c841ffaee2f6759c2e78fc4fda32e10e80dcb658b639d1214"
+      "size": 4778002,
+      "sha256": "99e3b66d97a1161a6b63e7c2de1920f84b81ca877ffa61b4821e8d4c7504b234"
     }
   ]
 }
