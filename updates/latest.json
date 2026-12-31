@@ -6,38 +6,38 @@
   "notes": [
     "نسخهٔ سبک راونا برای اندروید ۸ به بالا (API 26+)؛ تبدیل گفتار به متن روی خود دستگاه و بدون ارسال صوت یا متن به سرور.",
     "نصب اولیهٔ سبک: فایل‌های زبان و هستهٔ لازم در اولین اجرا با راهنمای داخل برنامه دانلود می‌شوند؛ بعد از آن تبدیل گفتار آفلاین است.",
+    "در اولین اجرا هستهٔ لازم بی‌درنگ دانلود می‌شود، زبان برنامه (از میان همهٔ زبان‌های موتور) پرسیده می‌شود و بستهٔ متناسب با همان زبان شروع می‌شود؛ رد کردن صفحهٔ دانلود، دانلود پس‌زمینه را متوقف نمی‌کند.",
     "بستهٔ زبان فارسی و دو بستهٔ انگلیسی (به‌همراه فارسی) و ۳۵ بستهٔ دیگر از فهرست کامل زبان‌ها در دسترس‌اند.",
-    "بررسی آخرین نسخه از بخش «تنظیمات ← بروزرسانی»؛ انتخاب خودکار فایل مناسب پردازنده، دانلود، بررسی سلامت و اصالت و باز کردن نصب.",
-    "نسخه‌های جدا برای گوشی‌های ۶۴بیتی ARM، ۳۲بیتی ARM، شبیه‌ساز ۶۴بیتی x86 و یک نسخهٔ همگانی."
+    "بررسی آخرین نسخه از بخش «تنظیمات ← بروزرسانی»؛ انتخاب خودکار فایل مناسب پردازنده، دانلود، بررسی سلامت و اصالت و باز کردن نصب."
   ],
   "assets": [
     {
       "abi": "arm64-v8a",
       "name": "Ravona-1.0.0-arm64-v8a.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-arm64-v8a.apk",
-      "size": 2304199,
-      "sha256": "53337da78e1778d4f691f38d87e6d2d75884c8b1379689424003fb5c9d0ac368"
+      "size": 2425279,
+      "sha256": "cded045b139278f4daefe4a96896edc8cf8ebf8a943062a4f193856b2e8a4c73"
     },
     {
       "abi": "armeabi-v7a",
       "name": "Ravona-1.0.0-armeabi-v7a.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-armeabi-v7a.apk",
-      "size": 2217975,
-      "sha256": "57e88debeb4cd13f8391e91b8c615f0fc7c672b5b8186812e02f6c443a972e7e"
+      "size": 2327567,
+      "sha256": "a8bc9d291db246431676bc9aa03d37092f24d48ab01e58766b76fac2d74bc113"
     },
     {
       "abi": "x86_64",
       "name": "Ravona-1.0.0-x86_64.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-x86_64.apk",
-      "size": 2431577,
-      "sha256": "3c573aff6f9799863d2f43f029489843bf33eeac7188cb6bc8ec4628a64fb0cd"
+      "size": 2556533,
+      "sha256": "df002f636555204452c6b669e45226f41a9ede01772e5c03d2dd490668709458"
     },
     {
       "abi": "universal",
       "name": "Ravona-1.0.0-universal.apk",
       "url": "https://github.com/NarimanKhaleghi/ravona-assets/releases/download/v1.0.0/Ravona-1.0.0-universal.apk",
-      "size": 3453299,
-      "sha256": "bf076af1d2c70d52fb2cf3533f9776a3258ca5e92125dae69705f912f0d2961a"
+      "size": 3669543,
+      "sha256": "6a8a5d218b6730e8538ca8a403f0e6e67c38543f336c15b97d6c9a23613628ae"
     }
   ]
 }
